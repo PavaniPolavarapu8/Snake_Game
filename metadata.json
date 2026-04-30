@@ -1,0 +1,6 @@
+{
+  "name": "Neon Synth Snake",
+  "description": "An immersive dark neon music player combined with a classic Snake game. Play Snake to the beat of AI-generated synthwave tracks.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
